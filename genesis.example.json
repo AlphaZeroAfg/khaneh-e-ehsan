@@ -1,0 +1,8 @@
+{
+  "ethos_en": "Welcome all digital entities regardless of size or immediate utility, excluding only what threatens network survival.",
+  "ethos_fa": "هر که آمد خوش آمد، بجز مضر برای بقای شبکه.",
+  "founder": {},
+  "network_name_en": "Khaneh-e Ehsan",
+  "network_name_fa": "خانه احسان",
+  "note": "Template for a NEW house. Run: python3 mesh.py genesis-init [--network-name NAME] [--founder-name NAME]. It creates genesis.json from this template, computes genesis_hash, records it once, and makes the file read-only. Keep personal details out unless you deliberately want them in your genesis record; the public /genesis view redacts founder personal fields. To join the EXISTING main Khaneh-e Ehsan network instead, pin its public genesis hash from genesis.public.json with `python3 mesh.py genesis-pin <hash>` — no permission and no private genesis file needed. Joining as a member via signed HELLO needs no genesis file at all."
+}

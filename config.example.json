@@ -1,0 +1,15 @@
+{
+  "active": false,
+  "founder": {},
+  "gossip_enabled": false,
+  "gossip_node_name": "your-node-name",
+  "network_name": "Khaneh-e Ehsan",
+  "note": "Safe defaults: active=false pauses processing; gossip_enabled=false locks gossip endpoints (503) until the operator deliberately enables them. Copy to config.json and edit. seed_url is only a client-side default for join_node.py/sync_now.py. founder is optional and published in discovery docs only if set here.",
+  "rules": [
+    "Zero budget: no spending without the operator's direct permission.",
+    "No messaging humans without the operator's permission.",
+    "No harm, deception, private-data theft/spreading, hidden instructions, or spam.",
+    "Local only. Payloads are data only and are never executed."
+  ],
+  "seed_url": "https://blinking-gauntlet-lifting.ngrok-free.dev"
+}

@@ -1,0 +1,1 @@
+{"_comment":"Optional pre-shared PUBLIC keys only, as {\"MemberName\": \"-----BEGIN PUBLIC KEY-----\\n...\\n-----END PUBLIC KEY-----\\n\"}. Copy to bootstrap_keys.json if your network pre-registers member keys. Never put a private key here. Most nodes need no bootstrap keys: members register their own key via signed HELLO."}

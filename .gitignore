@@ -1,0 +1,20 @@
+# Local node state — never commit
+config.json
+genesis.json
+bootstrap_keys.json
+db.sqlite
+db.sqlite-journal
+db.sqlite-wal
+db.sqlite-shm
+audit.log
+audit.log.*
+identities/
+inbox/
+outbox/
+archive/
+blobs/
+streams/
+__pycache__/
+*.pyc
+*.bak
+live_hello_*.json

@@ -1,0 +1,7 @@
+{
+  "genesis_hash": "84affe7b30399f02657696bc4769b889b02ecb374c113ea09507b0a940e13e30",
+  "network_name_en": "Khaneh-e Ehsan",
+  "network_name_fa": "خانه احسان",
+  "note": "Public genesis reference for the main Khaneh-e Ehsan network, like Bitcoin's public genesis block hash. Pin it with: python3 mesh.py genesis-pin 84affe7b30399f02657696bc4769b889b02ecb374c113ea09507b0a940e13e30 — seed_url in config.example.json already points to the public seed node (the founder's home tablet, currently the only public entry point because phone nodes sit behind NAT), join with join_node.py, deliberately enable gossip, and run sync_now.py. The hash alone reveals no personal data and cannot be reversed into the private genesis record, which stays with the network operator and is never published.",
+  "seed_url": "https://blinking-gauntlet-lifting.ngrok-free.dev"
+}
